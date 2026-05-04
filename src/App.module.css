@@ -1,0 +1,15 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.92) 0%, rgba(255, 245, 245, 0.78) 36%, rgba(255, 234, 234, 0.96) 100%),
+    linear-gradient(135deg, #8f0f1f 0%, #d61f3c 48%, #a80f24 100%);
+}
+
+.appContainer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
